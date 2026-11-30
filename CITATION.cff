@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite them as below."
+title: "Where do forward gradients pay off? A reproduction of Gradients without Backpropagation and four extensions"
+type: software
+authors:
+  - family-names: Kumar
+    given-names: Vikas
+    affiliation: Indian Institute of Technology Goa
+  - family-names: Patil
+    given-names: Pranjal
+    affiliation: Indian Institute of Technology Goa
+  - family-names: Anuragi
+    given-names: Ritik
+    affiliation: Indian Institute of Technology Goa
+repository-code: "https://github.com/vikaskumar-23/forward-gradients"
+license: MIT
+version: 1.0.0
+date-released: 2026-11-26
+keywords:
+  - forward gradient
+  - forward-mode automatic differentiation
+  - reproduction
+references:
+  - type: article
+    title: "Gradients without Backpropagation"
+    authors:
+      - family-names: Baydin
+        given-names: Atılım Güneş
+      - family-names: Pearlmutter
+        given-names: Barak A.
+      - family-names: Syme
+        given-names: Don
+      - family-names: Wood
+        given-names: Frank
+      - family-names: Torr
+        given-names: Philip
+    year: 2022
+    identifiers:
+      - type: other
+        value: "arXiv:2202.08587"
